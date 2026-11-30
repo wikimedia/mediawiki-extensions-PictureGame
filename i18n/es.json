@@ -4,7 +4,8 @@
 			"Ciencia Al Poder",
 			"DiegoAmbrocio",
 			"Fitoschido",
-			"Jack Phoenix"
+			"Jack Phoenix",
+			"No se"
 		]
 	},
 	"picturegame-signup": "Registrarse",
@@ -27,6 +28,7 @@
 	"picturegame-creategamenotloggedin": "Debes iniciar sesión para crear un juego de imágenes.",
 	"picturegame-creategamewelcome": "Sube dos fotos, añade algunos pies de foto y luego vuélvete loco calificando las fotos de todos. Es así de fácil.",
 	"picturegame-creategameplayinstead": "Juega en su lugar",
+	"picturegame-creategamegametitle": "Título del juego de imágenes",
 	"picturegame-creategamecaptiontext": "Leyenda",
 	"picturegame-creategamefiletext": "Archivo",
 	"picturegame-creategamecreateplay": "Crear y jugar",
@@ -61,8 +63,10 @@
 	"picturegame-next": "sig.",
 	"picturegame-prev": "ant.",
 	"picturegame-gallery": "Galería",
+	"picturegame-empty": "No hay juegos de imágenes en la base de datos. ¡Puedes [{{fullurl:Special:PictureGameHome|picGameAction=startCreate}} crear un nuevo juego de imágenes!]",
 	"picturegame-images-category": "Juegos de imágenes",
 	"picturegame-none": "ninguno",
+	"picturegame-image-picker-launch-button": "Usar una imagen existente",
 	"picturegame-image-picker-select": "Seleccionar",
 	"picturegame-js-change-image": "Cambiar imagen",
 	"picturegame-js-edit": "Editar",
